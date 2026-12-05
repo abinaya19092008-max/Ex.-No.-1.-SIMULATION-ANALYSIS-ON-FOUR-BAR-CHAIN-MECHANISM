@@ -1,6 +1,6 @@
 # Ex. No.  - SIMULATION ANALYSIS ON FOUR BAR CHAIN MECHANISM
 
-## DATE: 
+## DATE: 30/11/2026
 
 ## AIM:
 
@@ -53,6 +53,12 @@
 
 
 ## Output:
+<img width="1004" height="461" alt="image" src="https://github.com/user-attachments/assets/dfe9ef69-1fe9-41dc-bb26-a9b309c17011" />
+<img width="850" height="401" alt="image" src="https://github.com/user-attachments/assets/9a1c2206-1802-4165-9427-090954c2ab1c" />
+<img width="935" height="457" alt="image" src="https://github.com/user-attachments/assets/f2907383-abec-4217-a09c-7f31d9fef39b" />
+
+
+
 
 
 ### Name:
