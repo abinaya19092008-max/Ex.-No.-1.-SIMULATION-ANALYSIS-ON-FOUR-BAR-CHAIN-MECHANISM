@@ -1,6 +1,6 @@
 # Ex. No.  - SIMULATION ANALYSIS ON FOUR BAR CHAIN MECHANISM
 
-## DATE: 30/11/2026
+## DATE: 01/12/2026
 
 ## AIM:
 
@@ -45,14 +45,7 @@
 ###   3. Finally, calculate ωcd from the relation v = rω 
 ###   Thus, link CD revolves with ωcd = 4 rad/s (clockwise about D) 
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/97627fa4-0d38-412c-8745-082bd7b85299)
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/15f7e50d-486d-46d0-bed0-8f51b36e7396)
-
-![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/b01469ff-cb80-4ca6-a6ef-ae521ee9b717)
-
-
-## Output:
 <img width="1004" height="461" alt="image" src="https://github.com/user-attachments/assets/dfe9ef69-1fe9-41dc-bb26-a9b309c17011" />
 <img width="850" height="401" alt="image" src="https://github.com/user-attachments/assets/9a1c2206-1802-4165-9427-090954c2ab1c" />
 <img width="935" height="457" alt="image" src="https://github.com/user-attachments/assets/f2907383-abec-4217-a09c-7f31d9fef39b" />
@@ -61,8 +54,8 @@
 
 
 
-### Name:
-### Register Number: 
+### Name: ABINAYA A
+### Register Number: 26004753
 
 ## RESULT:
  ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
